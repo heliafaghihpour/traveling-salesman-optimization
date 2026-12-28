@@ -64,6 +64,10 @@ The maps use fixed random seeds, so they are the same every time. Running times 
 - These are small experiments: one map per size and layout, with one set of parameters for each algorithm.
 - SA recalculates the full tour length for every move. Calculating only the change would make it much faster.
 
-## Author
+## Authors
 
-Helia Faghihpour
+Made by a team of three for an algorithms course at Bahçeşehir University:
+
+- Helia Faghihpour
+- Yasmin Suleyman
+- One more teammate
