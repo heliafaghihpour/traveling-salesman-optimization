@@ -66,8 +66,8 @@ The maps use fixed random seeds, so they are the same every time. Running times 
 
 ## Authors
 
-Made by a team of three for an algorithms course at Bahçeşehir University:
+Made as a group project for an algorithms course at Bahçeşehir University:
 
 - Helia Faghihpour
 - Yasmin Suleyman
-- One more teammate
+- Sasan Shafieimatanagh
